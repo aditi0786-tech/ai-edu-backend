@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+tensorflow-cpu
+numpy
+joblib
+langchain-chroma
+langchain-huggingface
