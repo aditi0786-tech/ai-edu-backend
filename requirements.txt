@@ -1,7 +1,7 @@
 fastapi
 uvicorn
 pydantic
-tensorflow-cpu
+tensorflow
 numpy
 joblib
 langchain-chroma
